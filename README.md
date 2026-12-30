@@ -25,3 +25,11 @@ Running It Locally
 Bash
 pip install -r requirements.txt
 streamlit run app.py
+
+
+<img width="1212" height="421" alt="image" src="https://github.com/user-attachments/assets/4d367083-63f0-4ee3-80da-110dcd48d389" />
+
+<img width="1275" height="502" alt="image" src="https://github.com/user-attachments/assets/b6566e8f-e1bd-4c3d-95ae-98e0b082fa73" />
+
+
+
