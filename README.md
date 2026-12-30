@@ -1,6 +1,5 @@
 # Animal-Recognition-using-CNN
 
-# Animal Recognition using CNN
 
 I built this project to classify images across **90 animal categories** using a CNN in TensorFlow/Keras, then wrapped it in a Streamlit app so anyone can upload a photo and test it.
 
